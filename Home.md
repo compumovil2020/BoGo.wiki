@@ -1,5 +1,5 @@
 ## Mónica Alejandra Álvarez Carrillo
-Le gusta Pedrito
+Me gusta los Simpson
 
 ***
 
@@ -12,12 +12,12 @@ Hola soy Sebastián, estudiante de Ingeniería de Sistemas en la Pontificia Univ
 ***
 
 ## Laura Mariana Jiménez Jiménez
-Rompe corazones
+Me gusta café
 
 ***
 
 ## Sergio Andrés Mejía Tovar
-Heterocurioso
+Me gusta el sushi
 ***
 
 ## Julian David Parada Galvis
