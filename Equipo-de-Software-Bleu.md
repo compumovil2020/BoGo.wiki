@@ -1,11 +1,9 @@
-# Nuestro Equipo
-***
-## Mónica Alejandra Álvarez Carrillo
+# Mónica Alejandra Álvarez Carrillo
 Me gusta los Simpson
 
 ***
 
-## Sebastián Gutiérrez Zambrano
+# Sebastián Gutiérrez Zambrano
 
 ![Img](https://imgur.com/J46GAMM.jpg)
 
@@ -13,16 +11,16 @@ Hola soy Sebastián, estudiante de Ingeniería de Sistemas en la Pontificia Univ
 
 ***
 
-## Laura Mariana Jiménez Jiménez
+# Laura Mariana Jiménez Jiménez
 Me gusta café
 
 ***
 
-## Sergio Andrés Mejía Tovar
+# Sergio Andrés Mejía Tovar
 Me gusta el sushi
 ***
 
-## Julian David Parada Galvis
+# Julian David Parada Galvis
 
 ![Img](https://i.imgur.com/QFj08ZJ.jpg?1)
 
