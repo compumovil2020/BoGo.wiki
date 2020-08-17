@@ -22,7 +22,13 @@ Me gusta café
 ***
 
 ## Sergio Andrés Mejía Tovar
-¡Hola! Soy Sergio Mejía 
+
+<p align="center">
+  <img width="auto" height="350px" src="https://i.imgur.com/1avifO0.jpg">
+</p>
+
+¡Hola! Soy Sergio A. Mejía, estudiante de VIII Semestre de Ingeniería de Sistemas y monitor académico del Departamento. Los libros y el diseño gráfico son mi pasión fuera de la ingeniería, así como aprender idiomas 🇨🇴🇬🇧🇮🇹🇯🇵🇩🇪. Mi plan de vida es continuar mis estudios en Italia y establecerme en Europa. Me gusta también jugar videojuegos, leer y escribir ciencia ficción y salir ocasionalmente en bicicleta. Amo el sushi y el ajiaco, dos polos opuestos en la comida típica del mundo.
+
 ***
 
 ## Julian David Parada Galvis
