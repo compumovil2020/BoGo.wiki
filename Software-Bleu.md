@@ -1,5 +1,5 @@
 # BoGo!
-![Img](https://drive.google.com/file/d/1lgPukUDbWtNavBj166pfTF5mX2jdQAQA/view?usp=sharing)
+![Img](https://drive.google.com/file/d/17yeSZhzGJqfSOnsHyEpJpeeO9yajq0LM/view?usp=sharing)
 Acá va una descripción de BoGo!
 
 ***
