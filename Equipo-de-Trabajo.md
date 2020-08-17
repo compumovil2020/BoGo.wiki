@@ -38,7 +38,7 @@ Me llamo Mariana, en realidad me gusta más mi segundo nombre pero el 90% de las
 ## Julian David Parada Galvis
 
 <p align="center">
-  <img width="auto" height="350px" src="https://i.imgur.com/QFj08ZJ.jpg?1">
+  <img width="700px" height="auto" src="https://i.imgur.com/MxvwW2A.jpg">
 </p>
 
 ¡Mucho Gusto! Soy Julian, tengo 19 años y soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Pienso que soy un joven tranquilo, que se apasiona por todo y le gusta hacer lo que hace mientras ayuda a los demás. Me apasiona la comida, las hamburguesas y la comida rápida. Me gusta la vida tranquila y placentera. Mi sueño es poder establecerme en España, estudiar en Francia y poder aprender acerca de la cultura e historia de estos paises; Practico ciclismo en mis tiempos libres y trato de mantener mi mente ocupada todo el tiempo.
