@@ -1,3 +1,8 @@
+# BoGo!
+![Img](https://drive.google.com/file/d/1lgPukUDbWtNavBj166pfTF5mX2jdQAQA/view?usp=sharing)
+Acá va una descripción de BoGo!
+
+***
 ## Mónica Alejandra Álvarez Carrillo
 Me gusta los Simpson
 
