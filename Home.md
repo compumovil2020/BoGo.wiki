@@ -3,7 +3,7 @@
 <p align="center">
   <img width="auto" height="350px" src="https://i.imgur.com/qj7505F.jpg">
 </p>
-Grupo de estudiantes universitarios pertenecientes a la secta de nuestro gran señor Álvaro Uribe Vélez. Traficantes de contenido underground, chistes malos,  memes viejos y emociones. Adictos a la reflauta y las referencias. Orgullosamente racistas, con aquella otredad proveniente de fuera de la capital, aunque esté conformado en su minoria por tierracalienteses.
+Somos un grupo de estudiantes de ingeniería de sistemas de la Pontificia Universidad Javeriana. Apasionados por la programación, el estudio, la investigación y que siempre están en busca de nuevos horizontes.
 
 ***
 
