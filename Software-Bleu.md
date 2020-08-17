@@ -27,5 +27,5 @@ Me gusta el sushi
 
 ## Julian David Parada Galvis
 
-![Img](https://imgur.com/QFj08ZJ.jpg)
+![Img](https://i.imgur.com/QFj08ZJ.jpg?1)
 Toche
