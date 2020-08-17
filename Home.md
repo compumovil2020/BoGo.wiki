@@ -1,5 +1,8 @@
 # Software Bleu!
 ***
+<p align="center">
+  <img width="auto" height="350px" src="https://i.imgur.com/qj7505F.jpg">
+</p>
 Acá va una descripción de Software Bleu!
 ***
 
