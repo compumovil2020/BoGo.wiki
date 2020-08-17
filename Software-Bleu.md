@@ -1,5 +1,5 @@
 # BoGo!
-![Img](https://drive.google.com/file/d/17yeSZhzGJqfSOnsHyEpJpeeO9yajq0LM/view?usp=sharing)
+![Img](https://livejaverianaedu-my.sharepoint.com/:i:/g/personal/julian_parada_javeriana_edu_co/EX8pivcsRldBg3ZX8wxmFtsBsIyKQtBex_YwKx-x4HDF-A?e=QNG0Td)
 Acá va una descripción de BoGo!
 
 ***
