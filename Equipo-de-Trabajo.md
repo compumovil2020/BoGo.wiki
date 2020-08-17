@@ -1,18 +1,3 @@
-# Software Bleu!
-***
-Acá va una descripción de Software Bleu!
-***
-
-# BoGo!
-***
-
-<p align="center">
-  <img width="auto" height="350px" src="https://i.imgur.com/cVh5KZZ.jpg">
-</p>
-Acá va una descripción de BoGo!
-
-***
-
 # Equipo de Trabajo
 ***
 
