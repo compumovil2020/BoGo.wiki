@@ -4,7 +4,7 @@ Acá va una descripción de BoGo!
 
 ***
 ## Nuestro Equipo
-
+***
 ### Mónica Alejandra Álvarez Carrillo
 Me gusta los Simpson
 
