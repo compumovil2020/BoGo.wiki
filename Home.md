@@ -3,7 +3,7 @@
 <p align="center">
   <img width="auto" height="350px" src="https://i.imgur.com/qj7505F.jpg">
 </p>
-Acá va una descripción de Software Bleu!
+Grupo de estudiantes universitarios pertenecientes a la secta de nuestro gran señor Álvaro Uribe Vélez. Traficantes de porno underground, chistes malos,  memes viejos y perico. Adictos a la reflauta y las referencias. Orgullosamente racistas, con aquella otredad proveniente de fuera de la capital, aunque esté conformado en su mayoría por tierracalienteses.
 ***
 
 # BoGo!
