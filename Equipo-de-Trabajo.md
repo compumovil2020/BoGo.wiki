@@ -28,7 +28,7 @@ Me llamo Mariana, en realidad me gusta más mi segundo nombre pero el 90% de las
   <img width="auto" height="350px" src="https://i.imgur.com/1avifO0.jpg">
 </p>
 
-¡Hola! Soy Sergio A. Mejía, estudiante de VIII Semestre de Ingeniería de Sistemas y monitor académico del Departamento en la Pontificia Universidad Javeriana. Los libros y el diseño gráfico son mi pasión fuera de la ingeniería, así como aprender idiomas 🇨🇴🇬🇧🇮🇹🇯🇵🇩🇪. Mi plan de vida es continuar mis estudios en Italia y establecerme en Europa. Me gusta también jugar videojuegos, leer y escribir ciencia ficción y salir ocasionalmente en bicicleta. Amo el sushi y el ajiaco, dos polos opuestos en la comida típica del mundo.
+¡Hola! Soy Sergio A. Mejía, tengo 20 años y soy estudiante de VIII Semestre de Ingeniería de Sistemas y monitor académico del Departamento en la Pontificia Universidad Javeriana. Los libros y el diseño gráfico son mi pasión fuera de la ingeniería, así como aprender idiomas 🇨🇴🇬🇧🇮🇹🇯🇵🇩🇪. Mi plan de vida es continuar mis estudios en Italia y establecerme en Europa. Me gusta también jugar videojuegos, leer y escribir ciencia ficción y salir ocasionalmente en bicicleta. Amo el sushi y el ajiaco, dos polos opuestos en la comida típica del mundo.
 
 ***
 
