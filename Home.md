@@ -1,4 +1,5 @@
 ## Mónica Alejandra Álvarez Carrillo
+Le gusta Pedrito
 
 ***
 
@@ -11,11 +12,13 @@ Hola soy Sebastián, estudiante de Ingeniería de Sistemas en la Pontificia Univ
 ***
 
 ## Laura Mariana Jiménez Jiménez
+Rompe corazones
 
 ***
 
 ## Sergio Andrés Mejía Tovar
-
+Heterocurioso
 ***
 
 ## Julian David Parada Galvis
+Toche
