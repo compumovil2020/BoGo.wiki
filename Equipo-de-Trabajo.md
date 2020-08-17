@@ -1,8 +1,11 @@
 # Equipo de Trabajo
 ***
+<p align="center">
+  <img width="auto" height="350px" src="https://i.imgur.com/0UhBmsw.png?1">
+</p>
 
 ## Mónica Alejandra Álvarez Carrillo
-Me gusta los Simpson
+Hola, soy Mónica, estudiante de octavo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Me considero una persona introvertida, aunque también disfruto mucho de la compañía de mis amigos. Vivo enamorada de los libros, en especial de las novelas, la poesía y uno que otro thriller, la gente cuando ve mi colección me pregunta: ¿Te has leído todos estos libros? No, tengo toda una vida para leerlos. También me gustan los videojuegos, los animales y las caricaturas. Mis favoritas: Los Simpson y Escandalosos.
 
 ***
 
