@@ -1,0 +1,5 @@
+Sebastián Gutiérrez Zambrano
+
+![](https://imgur.com/J46GAMM)
+
+Hola soy Sebastián, estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana. Soy un chico intrépido, irreverente y carismático, responsable y compañerista. Amante de las hamburguesas y la comida Mexicana. ¿Mi sueño? Ir a a México y conocer su cultura e ir a Japón y conocer las instalaciones de Nintendo. ¿Por qué Nintendo? Desde que tengo memoria he jugado  bastantes videojuegos de esa compañía en sus diferentes consolas; soy un fanático de la franquicia de The Legend of Zelda. Hago gimnasia como pasatiempo y me gusta practicar cualquier deporte
