@@ -32,24 +32,3 @@ Me gusta café
 </p>
 
 ¡Mucho Gusto! Soy Julian, tengo 19 años y soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Pienso que soy un joven tranquilo, que se apasiona por todo y le gusta hacer lo que hace mientras ayuda a los demás. Me apasiona la comida, las hamburguesas y la comida rápida. Me gusta la vida tranquila y placentera. Mi sueño es poder establecerme en España, estudiar en Francia y poder aprender acerca de la cultura e historia de estos paises; Practico ciclismo en mis tiempos libres y trato de mantener mi mente ocupada todo el tiempo.
-
-# Entregables
-***
-
-## Diagrama de Casos de Uso
-<p align="center">
-  <img width="auto" height="500px" src="https://i.imgur.com/Hcfz4ZG.jpg">
-</p>
-
-Acá va una descripción de CU!
-
-***
-
-## Diagrama de Clases
-<p align="center">
-  <img width="auto" height="350px" src="https://i.imgur.com/gW4muwu.jpg">
-</p>
-
-Acá va una descripción de Clases!
-
-***
