@@ -10,7 +10,7 @@ Acá va una descripción de BoGo!
 
 ***
 
-#Equipo
+# Equipo de Trabajo
 ***
 
 ## Mónica Alejandra Álvarez Carrillo
