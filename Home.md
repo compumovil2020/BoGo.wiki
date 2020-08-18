@@ -11,7 +11,7 @@ Somos un grupo de estudiantes de ingeniería de sistemas de la Pontificia Univer
 ***
 
 <p align="center">
-  <img width="auto" height="150vw" src="https://i.imgur.com/cVh5KZZ.jpg">
+  <img width="auto" height="250vw" src="https://i.imgur.com/cVh5KZZ.jpg">
 </p>
 BoGo! es una idea sencilla e innovadora que permite a los usuarios tener al alcance de su celular lugares y actividades de su interés en la ciudad de bogotá, poder calificarlos, recibir recomendaciones e incluso rutas de como llegar para poder vivir y disfrutar la ciudad.
 
