@@ -10,7 +10,7 @@
 
 ## Diagrama de Clases
 <p align="center">
-  <img width="70%" height="auto" src="https://i.imgur.com/gW4muwu.jpg">
+  <img width="700vw" height="auto" src="https://i.imgur.com/gW4muwu.jpg">
 </p>
 
 ***
