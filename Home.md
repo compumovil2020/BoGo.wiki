@@ -1,7 +1,7 @@
 # Software Bleu!
 ***
-<p align="center">
-  <img width="auto" height="350px" src="https://i.imgur.com/qj7505F.jpg">
+<p align="left">
+  <img width="auto" height="250vw" src="https://i.imgur.com/2rRg8Ho.png">
 </p>
 Somos un grupo de estudiantes de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Apasionados por la programación, el estudio, la investigación y que siempre están en busca de nuevos horizontes. Con una gran variedad de intereses, desde la comida, los viajes, los gatos y muchas cosas mas que ayudarán al desarrollo de cada uno de nosotros y del proyecto.
 
