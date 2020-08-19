@@ -24,6 +24,10 @@ Hola soy Sebastián, estudiante de Ingeniería de Sistemas en la Pontificia Univ
 
 ## Laura Mariana Jiménez Jiménez
 
+<p align="center">
+  <img width="350px" height="auto" src="https://i.imgur.com/vfIrSmH.jpg">
+</p>
+
 Me llamo Mariana, en realidad me gusta más mi segundo nombre pero el 90% de las personas me llaman Laura así que ya me acostumbre. Tengo 21 años y estudio Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Me considero una persona activa, tengo la necesidad intrínseca de estar haciendo siempre algo y me gusta madrugar. Soy empática y me gusta mucho poner mis habilidades al servicio de los demás. Soy muy exigente conmigo misma y eso hace que me frustre más seguido de lo normal. Me encanta conocer lugares nuevos, el café en todas sus presentaciones y amo mis gatos. Me gustaría hacer mis estudios de posgrado en Francia ya que conocer ese lugar es mi sueño desde que soy una niña. 
 
 ***
