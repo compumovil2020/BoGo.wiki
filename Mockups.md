@@ -16,13 +16,13 @@
   <img width="auto" height="400vw" src="https://i.imgur.com/DLvvZ3v.png">
 </p>
 
-# Pagina principal
+# Página principal
 ***
 <p align="center">
   <img width="auto" height="400vw" src="https://i.imgur.com/bWk5WlS.png">
 </p>
 
-# Menu principal
+# Menú principal
 ***
 <p align="center">
   <img width="auto" height="400vw" src="https://i.imgur.com/qtoofqW.png">
@@ -56,4 +56,46 @@
 ***
 <p align="center">
   <img width="auto" height="400vw" src="https://i.imgur.com/wSR5FLg.png">
+</p>
+
+# Mapa del lugar
+***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/eK0Fymk.png">
+</p>
+
+# Mapa general
+***
+<p align="center">
+  <img width="auto" height="400vw" src="">
+</p>
+
+# Calendario
+***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/wU6Mq8m.png">
+</p>
+
+# Lista de deseos
+***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/OW0pUt2.png">
+</p>
+
+# Lugares marcados como favoritos
+***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/5dUbswg.png">
+</p>
+
+# Historial
+***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/rZgOVp7.png">
+</p>
+
+# Hacer una solicitud
+***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/eoe759l.png">
 </p>
