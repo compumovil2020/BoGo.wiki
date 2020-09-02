@@ -26,3 +26,4 @@ BoGo! es una idea sencilla e innovadora que permite a los usuarios tener al alca
 ## Presentación de la propuesta
 
 ## Prototipos de diseño
+[[Mockups]]
