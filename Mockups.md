@@ -1,5 +1,5 @@
 # Bienvenida
 ***
 <p align="center">
-  <img width="auto" height="250vw" src="[img]https://i.imgur.com/gO2g2PD.png[/img]">
+  <img width="auto" height="250vw" src="https://i.imgur.com/0UhBmsw.png">
 </p>
