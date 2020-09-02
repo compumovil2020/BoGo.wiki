@@ -22,3 +22,7 @@ BoGo! es una idea sencilla e innovadora que permite a los usuarios tener al alca
 
 ## Casos de Uso y Diagrama de Clases
 [[Casos de Uso y Clases]]
+
+## Presentación de la propuesta
+
+## Prototipos de diseño
