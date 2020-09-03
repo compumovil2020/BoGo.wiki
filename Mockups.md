@@ -67,7 +67,7 @@
 # Mapa general
 ***
 <p align="center">
-  <img width="auto" height="400vw" src="">
+  <img width="auto" height="400vw" src="https://i.imgur.com/XKVO7WG.png">
 </p>
 
 # Calendario
