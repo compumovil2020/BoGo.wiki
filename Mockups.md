@@ -25,7 +25,7 @@
 # Menú principal
 ***
 <p align="center">
-  <img width="auto" height="400vw" src="https://i.imgur.com/qtoofqW.png">
+  <img width="auto" height="400vw" src="https://i.imgur.com/2Xg21zS.png">
 </p>
 
 # Búsqueda
@@ -98,4 +98,16 @@
 ***
 <p align="center">
   <img width="auto" height="400vw" src="https://i.imgur.com/eoe759l.png">
+</p>
+
+# Redimir puntos
+***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/ZHMwKJs.png">
+</p>
+
+# Ver cupones redimidos
+***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/Y9CXAMo.png">
 </p>
