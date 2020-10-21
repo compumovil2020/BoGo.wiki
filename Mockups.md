@@ -106,8 +106,31 @@
   <img width="auto" height="400vw" src="https://i.imgur.com/ZHMwKJs.png">
 </p>
 
-# Ver cupones redimidos
+# Ver cupones/puntos redimidos
 ***
 <p align="center">
   <img width="auto" height="400vw" src="https://i.imgur.com/Y9CXAMo.png">
 </p>
+
+# Mi perfil
+***
+
+# Agregar amigos
+***
+
+# Mis amigos
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/xyKF8W9.png
+">
+</p>
+***
+
+# Chat
+***
+
+# Seguir a un amigo
+***
+
+
+
+
