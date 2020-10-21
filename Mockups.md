@@ -114,18 +114,27 @@
 
 # Mi perfil
 ***
+<p align="center">
+  <img width="auto" height="400vw" src=" https://i.imgur.com/RZj0Iyn.png">
+</p>
 
 # Agregar amigos
 ***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/EH88Bk0.png">
+</p>
 
 # Mis amigos
-<p align="center">
-  <img width="auto" height="400vw" src="https://i.imgur.com/xyKF8W9.png
-">
-</p>
 ***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/xyKF8W9.png">
+</p>
+
 
 # Chat
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/bM1j1k1.png">
+</p>
 ***
 
 # Seguir a un amigo
