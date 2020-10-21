@@ -3,7 +3,7 @@
 
 ## Diagrama de Casos de Uso
 <p align="center">
-  <img width="450vw" height="auto" src="https://i.imgur.com/kPqLYDf.jpg">
+  <img width="450vw" height="auto" src="https://imgur.com/LAXsf5l">
 </p>
 
 ***
