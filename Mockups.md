@@ -132,13 +132,16 @@
 
 
 # Chat
+***
 <p align="center">
   <img width="auto" height="400vw" src="https://i.imgur.com/bM1j1k1.png">
 </p>
-***
 
 # Seguir a un amigo
 ***
+<p align="center">
+  <img width="auto" height="400vw" src="https://i.imgur.com/9Ee8CLY.png">
+</p>
 
 
 
