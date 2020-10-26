@@ -1,3 +1,10 @@
+# Diagrama de navegación de BoGo!
+***
+<p align="center">
+  <img width="auto" height="auto" src="https://i.imgur.com/MJs3Q55.png">
+</p>
+
+
 # Bienvenida
 ***
 <p align="center">
